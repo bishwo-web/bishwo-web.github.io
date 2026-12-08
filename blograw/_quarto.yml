@@ -98,6 +98,9 @@ website:
       - href: categories.qmd
         text: বিভাগ
         icon: collection
+      - href: authors.qmd
+        text: লেখক
+        icon: people
       - text: "সাম্প্রতিক"
         icon: card-checklist
         href: latest.qmd
