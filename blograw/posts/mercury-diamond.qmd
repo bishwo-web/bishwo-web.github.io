@@ -1,8 +1,6 @@
 ---
 title: "বুধ গ্রহে হীরা!"
-author:
-  - name: "আব্দুল্যাহ আদিল মাহমুদ"
-    url: "../authors/adil.qmd"
+author: "আব্দুল্যাহ আদিল মাহমুদ"
 date: "2026-05-11"
 image: ../img/solar-system/mercury.jpg
 categories: [গ্রহ, সৌরজগৎ, সংবাদ]
@@ -25,5 +23,3 @@ description: বুধ সৌরজগতের সবচেয়ে ছোট গ
 
 - [দ্য বরাইটার সাইড নিউজ](https://www.thebrighterside.news/post/mercury-has-a-10-mile-thick-layer-of-diamonds-under-its-surface/)
 - [প্ল্যানেটারি ডট অর্গ](https://www.planetary.org/articles/2965)
-
-{{< include ../_related.qmd >}}

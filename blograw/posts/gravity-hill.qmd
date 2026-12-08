@@ -1,8 +1,6 @@
 ---
 title: "গ্র্যাভিটি হিলের রহস্য"
-author:
-  - name: "মোকারম হোসাইন"
-    url: "../authors/mokarom.hmtl"
+author: "মোকারম হোসাইন"
 date: "2016-10-14"
 image: ../img/earth/gravity-hill-2.jpg
 categories: [মহাকর্ষ, পৃথিবী]
@@ -28,4 +26,3 @@ description: সাধারণত একটি বস্তু নিজে ন
 ঊর্ধমুখী ঢাল বলে মনে হয়।
 
 ![গ্র্যাভিটি হিলের আরেকটি উদাহরণ](../img/earth/gravity-hill-2.jpg)
-{{< include ../_related.qmd >}}

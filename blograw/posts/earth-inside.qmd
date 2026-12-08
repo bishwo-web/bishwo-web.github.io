@@ -1,10 +1,6 @@
 ---
 title: "ইনফোগ্রাফিক: কোথায় কতটি পৃথিবীর জায়গা হবে?"
-author:
-  - name: আব্দুল্যাহ আদিল মাহমুদ
-    id: adil
-    image: ../img/site/adil.jpg
-    url: "../authors/adil.qmd"
+author: "আব্দুল্যাহ আদিল মাহমুদ"
 date: "2026-06-21"
 image: ../img/infographic/earth-inside-others.png
 categories: [ইনফোগ্রাফিক, সৌরজগৎ]
@@ -13,5 +9,3 @@ description: সূর্য বা বিভিন্ন গ্রহে কত
 ---
 
 ![ইনফোগ্রাফিক: কোথায় কতটি পৃথিবীর জায়গা হবে?](../img/infographic/earth-inside-others.png)
-
-{{< include ../_related.qmd >}}

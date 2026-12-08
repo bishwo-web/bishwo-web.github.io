@@ -1,8 +1,6 @@
 ---
 title: "সৌরজগতের ধূমকেতুর দুই উৎস কাইপার বেল্ট ও উর্ট ক্লাউড"
-author:
-  - name: "আব্দুল্যাহ আদিল মাহমুদ"
-    url: "../authors/adil.qmd"
+author: "আব্দুল্যাহ আদিল মাহমুদ"
 date: "2026-04-22"
 image: ../img/solar-system/kuiper-belt-oort-cloud.jpg
 categories: [সৌরজগৎ, সূর্য]
@@ -29,4 +27,3 @@ description: কাইপের বেল্টের বিস্তৃতি �
 
 - https://science.nasa.gov/solar-system/oort-cloud/facts/
 - https://www.esa.int/ESA_Multimedia/Images/2014/12/Kuiper_Belt_and_Oort_Cloud_in_context
-{{< include ../_related.qmd >}}

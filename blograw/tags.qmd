@@ -1,0 +1,16 @@
+---
+title: "ট্যাগ অনুযায়ী লেখা"
+description: "ট্যাগ ধরে সব লেখা দেখুন।"
+page-layout: article
+toc: false
+---
+
+::: {.column-margin}
+```{=html}
+<div id="bk-tags-side" class="bk-widget bk-tags bk-tags-side"></div>
+```
+:::
+
+```{=html}
+<div id="bk-tags-page"></div>
+```

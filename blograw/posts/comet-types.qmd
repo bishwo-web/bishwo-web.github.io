@@ -1,10 +1,6 @@
 ---
 title: "কতরকম ধূমকেতু!"
-author:
-  - name: আব্দুল্যাহ আদিল মাহমুদ
-    id: adil
-    image: ../img/site/adil.jpg
-    url: "../authors/adil.qmd"
+author: "আব্দুল্যাহ আদিল মাহমুদ"
 date: "2026-05-01"
 image: ../img/solar-system/comets.png
 categories: [ধূমকেতু, সূর্য, সৌরজগৎ]
@@ -39,5 +35,3 @@ description: স্বল্পকালীন বা স্বল্প পর�
 কিছু কিছু ধূমকেতু আবার সৌরজগতেরই বস্তু নয়। বাইরে থেকে এসে আবার ঘুরে চলে যায়। এদের নাম এক্সোকমেট বা বহির্ধূমকেতু। এমন দুটি ধূমকেতুর নাম ১এল/ওমুয়ামুয়া ও ২এল/বোরিসভ। ওমুয়ামুয়া ২০১৭ সালে ও বোরিসভ ২০১৯ সালে সৌরজগতের ভেতর দিয়ে উড়ে যায়।
 
 সূত্র: [ESA](https://www.esa.int/Science_Exploration/Space_Science/Comet_Interceptor/What_types_of_comets_are_there)
-
-{{< include ../_related.qmd >}}

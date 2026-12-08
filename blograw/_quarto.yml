@@ -1,11 +1,56 @@
 project:
   type: website
   output-dir: ../
-  pre-render:
-    - python3 related_posts.py
-  post-render:
-    - Rscript posts/_gen_posts_csv.R
-    - Rscript authors/_gen_authors_bio.R
+  pre-render: scripts/pre-render.py
+  post-render: scripts/post-render.py
+  render:
+    - "*.qmd"
+    - "posts/*.qmd"
+    - "authors/*.qmd"
+
+lang: bn
+language:
+  toc-title-document: "এ পাতায়"
+  listing-page-field-date: "তারিখ"
+  listing-page-field-title: "শিরোনাম"
+  listing-page-field-author: "লেখক"
+  listing-page-field-filter: "খুঁজুন"
+  listing-page-order-by: "সাজান"
+  listing-page-category-all: "সব"
+  listing-page-field-categories: "বিভাগ"
+  title-block-author-single: "লেখক"
+  title-block-author-plural: "লেখক"
+  title-block-published: "প্রকাশিত"
+
+blogkit:
+  per-page: 10
+  related: 5
+  labels:
+    searchPosts: "লেখা খুঁজুন"
+    moreTopics: "আরও"
+    topics: "বিষয়"
+    updated: "হালনাগাদ"
+    rss: "আরএসএস"
+    allPosts: "সব লেখা"
+    prevPost: "আগের লেখা"
+    nextPost: "পরের লেখা"
+    categories: "বিভাগ"
+    pickCategory: "একটি বিভাগ বেছে নিন"
+    onThisPage: "এ পাতায়"
+    archive: "আর্কাইভ"
+    tags: "ট্যাগ"
+    related: "একইরকম আরও লেখা"
+    allCategories: "সব বিভাগ"
+    allTags: "সব ট্যাগ"
+    category: "বিভাগ"
+    tag: "ট্যাগ"
+    pickTag: "একটি ট্যাগ বেছে নিন"
+    post: "টি লেখা"
+    posts: "টি লেখা"
+    prev: "আগের পাতা"
+    next: "পরের পাতা"
+    allBy: "{name}-এর সব লেখা ({n})"
+    of: "{b}টির মধ্যে {a}টি"
 
 website:
   title: "বিশ্ব ডট কম"
@@ -47,6 +92,12 @@ website:
       - href: "latest.html#category=রাতের আকাশ"
         text: রাতের আকাশ
         icon: moon-stars-fill
+      - href: tags.qmd
+        text: ট্যাগ
+        icon: tags
+      - href: categories.qmd
+        text: বিভাগ
+        icon: collection
       - text: "সাম্প্রতিক"
         icon: card-checklist
         href: latest.qmd
@@ -62,15 +113,6 @@ website:
       - href: "https://sky.bishwo.com/"
         text: আর্কাইভ
     right:
-#      - text: সকল লেখক
-#        icon: people-fill
- #       menu:
-  #        - text: "আব্দুল্যাহ আদিল মাহমুদ"
-   #         href: abdullah-adil-mahmud.qmd
-    #        icon: person-circle
-     #     - text: "নাসরুল্লাহ মাসুদ"
-      #      href: nasrullah-masud.qmd
-       #     icon: person-circle
       - text: ভিডিও
         icon: camera-video
         menu:
@@ -81,20 +123,7 @@ website:
             href: videos.qmd
             icon: camera-video-fill
 
-  sidebar:
-#    - id: abdullah-adil-mahmud
-    collapse-level: 2
-    contents: "posts/"
-    title: "পোস্টসমূহ"
-    style: "docked"
-    search: true
-
 format:
-  html:
-    #theme: flatly
-    theme: litera
+  blogkit-html:
     css: styles.css
     toc: true
-
-
-

@@ -1,28 +1,3 @@
-/* css styles */
-/* Hide the thumbnail container */
-.quarto-post .thumbnail {
-  display: none;
-}
-
-/* Adjust the post body to take full width */
-.quarto-post .body {
-  flex-basis: 80% !important;
-}
-
 .figcaption {
   text-align: center;
 }
-
-.alt-background {
-  background-color: #007bff;  /* Bootstrap primary blue */
-  border-radius: 10px; /* Optional: rounded corners */
-}
-
-/* Styles only the bullets/numbers inside .callout-body */
-.callout-body li::marker {
-  color: #007bff; /* Specific color for callout markers */
-  font-weight: bold;
-  content: "⊙ ";
-  font-size: 1.1em;
-}
-

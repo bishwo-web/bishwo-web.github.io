@@ -1,0 +1,23 @@
+# One entry per author; the key is the URL (authors/<key>.html).
+adil:
+  name: আব্দুল্যাহ আদিল মাহমুদ
+  image: img/site/adil.jpeg
+  tagline: বিশ্ব ডট কম-এর প্রতিষ্ঠাতা ও সম্পাদক
+  bio: >-
+    অনলাইন পোর্টাল বিশ্ব ডট কম-এর প্রতিষ্ঠাতা ও সম্পাদক। প্রকাশিত বইয়ের সংখ্যা ছয়টি। ক্যাডেট কলেজে শিক্ষকতা পেশায় নিয়োজিত আছেন।
+  links:
+    - {text: ওয়েব, href: "http://www.thinkermahmud.com"}
+mokarom:
+  name: মোকারম হোসাইন
+  image: img/site/mokarom.png
+  tagline: বৈজ্ঞানিক কর্মকর্তা, বিসিএসআইআর
+  bio: >-
+    বৈজ্ঞানিক কর্মকর্তা, বিসিএসআইআর। পড়াশোনা করেছেন ঢাকা বিশ্ববিদ্যালয়ে। ছাত্রজীবন থেকেই বিজ্ঞান লেখালেখির সাথে যুক্ত।
+nasrullah:
+  name: নাসরুল্লাহ মাসুদ
+  image: img/site/nasrullah.jpeg
+  tagline: শিক্ষক, বরেন্দ্র বিশ্ববিদ্যালয়
+  bio: >-
+    বরেন্দ্র বিশ্ববিদ্যালয়ের শিক্ষক হিসেবে কর্মরত আছেন।
+  links:
+    - {text: ওয়েব, href: "http://scholar.google.com/citations?user=NDQy8_kAAAAJ&hl=en"}

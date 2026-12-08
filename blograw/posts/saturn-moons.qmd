@@ -1,8 +1,6 @@
 ---
 title: "শনি গ্রহের উপগ্রহ এখন কয়টি?"
-author:
-  - name: "আব্দুল্যাহ আদিল মাহমুদ"
-    url: "../authors/adil.qmd"
+author: "আব্দুল্যাহ আদিল মাহমুদ"
 date: "2026-04-23"
 image: ../img/solar-system/saturn.jpg
 categories: [উপগ্রহ, গ্রহ, সৌরজগৎ]
@@ -31,4 +29,3 @@ description: এ লেখার সময় পর্যন্ত শনির �
 - https://science.nasa.gov/saturn/moons/
 - https://ssd.jpl.nasa.gov/sats/discovery.html
 - https://physics.uiowa.edu/news/2025/03/space-scientists-discover-128-new-moons-orbiting-saturn
-{{< include ../_related.qmd >}}

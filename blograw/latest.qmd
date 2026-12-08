@@ -1,7 +1,6 @@
 ---
 # title: "বিশ্ব ডট কম"
 # subtitle: "পৃথিবী ও মহাবিশ্বের গল্প"
-sidebar: true
 listing:
   contents: posts
   sort: "date desc"

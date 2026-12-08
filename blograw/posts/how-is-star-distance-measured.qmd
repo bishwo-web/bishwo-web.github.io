@@ -1,8 +1,6 @@
 ---
 title: "নক্ষত্রের দূরত্ব বের করা হয় কীভাবে?"
-author:
-  - name: "আব্দুল্যাহ আদিল মাহমুদ"
-    url: "../authors/adil.qmd"
+author: "আব্দুল্যাহ আদিল মাহমুদ"
 date: "2023-10-12"
 image: ../img/star/stars.jpg
 categories: [নক্ষত্র, দূরত্ব, মহাবিশ্ব]
@@ -40,5 +38,3 @@ description: পারালাক্স পদ্ধতি দিয়ে পৃ�
 - [কর্নেল বিশ্ববিদ্যালয়](http://curious.astro.cornell.edu/the-universe/79-stars-and-star-clusters/distances/359-how-can-i-measure-the-distance-of-a-star-beginner)
 - [হাউ স্টাফ ওয়ার্কস](https://science.howstuffworks.com/question224.htm)
 - [সায়েন্স ফোকাস](https://www.sciencefocus.com/space/how-do-we-calculate-distances-to-other-galaxies)
-
-{{< include ../_related.qmd >}}
